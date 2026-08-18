@@ -299,6 +299,14 @@ export const DEFAULT_SITE_CONTENT: SiteContent = {
         description: 'A club-organized RC glider competition focused on fundamentals of aerodynamics and flight. Participants design, build, and test fly their gliders for glide time and control precision.',
         color: '#0ea5e9',
       },
+      {
+        title: 'DSL – Drone Soccer League',
+        year: '2025',
+        icon: 'users',
+        image: '/images/events/DSC04875.jpg',
+        description: 'A drone soccer league competition which involved making small ESP drones for freshers. Teams competed in a fast-paced aerial soccer match emphasizing teamwork and agile flying.',
+        color: '#f59e0b',
+      },
     ],
   },
   achievements: {
@@ -306,24 +314,26 @@ export const DEFAULT_SITE_CONTENT: SiteContent = {
     subheading: 'Our victories and recognition in national and international drone competitions',
     journeyHeading: 'Our Journey',
     items: [
+
       { id: 1, title: 'Sky Maneuver - IIT Roorkee', year: '2025', award: '2nd Prize', image: '/images/achievements/SkyManeuver25.jpg', description: 'Secured 2nd prize in Sky Maneuver at IIT Roorkee with consistent performance across precision flight and maneuvering rounds.', icon: 'medal', color: 'blue' },
       { id: 2, title: 'Smart India Hackathon 2024', year: '2024', award: 'Winners - Hardware Edition', image: '/images/achievements/SIH24.jpg', description: 'We emerged as winners in the Hardware Edition of Smart India Hackathon 2024, delivering a practical, high-impact solution under tight constraints.', icon: 'award', color: 'yellow' },
       { id: 3, title: 'Aerothon 2024', year: '2024', award: 'Winner - Best Autonomous Drone', image: '/images/achievements/Aerothon24.jpg', description: 'At Aerothon 2024, our autonomous platform won the Best Autonomous Drone award for robust perception, planning, and mission execution.', icon: 'trophy', color: 'yellow' },
       { id: 4, title: 'IIT Kanpur Techkriti - Autodesk Design Challenge', year: '2024', award: 'Winner', image: '/images/achievements/Techkirti.jpg', description: 'Won the Autodesk Design Challenge at IIT Kanpur Techkriti, demonstrating superior design and engineering capabilities.', icon: 'trophy', color: 'yellow' },
       { id: 5, title: 'Sky Maneuver - IIT Roorkee', year: '2024', award: 'AIR 2', image: '/images/achievements/SkyManeuver24.png', description: 'Secured All India Rank 2 in Sky Maneuver event at IIT Roorkee 2024, demonstrating exceptional drone maneuvering capabilities.', icon: 'medal', color: 'blue' },
-      { id: 6, title: 'IIT Bombay Boeing Aeromodelling', year: '2023', award: '3 Teams in Top 20', image: '/images/achievements/Boeingiitbombay.jpg', description: 'Exceptional performance with 3 teams qualifying in the top 20 at IIT Bombay Boeing Aeromodelling Competition 2023.', icon: 'medal', color: 'blue' },
+
       { id: 7, title: 'SAE DDC 2023', year: '2023', award: 'AIR 1 - Best Aerodynamic Analysis (CFD)', image: '/images/achievements/SAEDDC23.jpg', description: 'Secured All India Rank 1 for Best Aerodynamic Analysis using Computational Fluid Dynamics at SAE Drone Design Challenge 2023.', icon: 'trophy', color: 'yellow' },
       { id: 8, title: 'Flight Fury - IIT Roorkee Techfest', year: '2023', award: 'AIR 3', image: '/images/achievements/Flightfury iit roorkee 23.jpg', description: 'Achieved All India Rank 3 in Flight Fury 2023 at IIT Roorkee Techfest, showcasing exceptional drone racing skills.', icon: 'trophy', color: 'orange' },
     ],
     timeline: [
       { year: '2023', title: 'Flight Fury – IIT Roorkee Techfest (AIR 3)', description: 'Achieved All India Rank 3 in Flight Fury 2023 at IIT Roorkee Techfest, showcasing exceptional drone racing skills and competitive performance.' },
       { year: '2023', title: 'SAE DDC 2023 – Best Aerodynamic Analysis (AIR 1)', description: 'Secured All India Rank 1 for Best Aerodynamic Analysis using Computational Fluid Dynamics at SAE Drone Design Challenge 2023.' },
-      { year: '2023', title: 'IIT Bombay Boeing Aeromodelling Competition (3 Teams in Top 20)', description: 'Demonstrated exceptional capability with 3 teams qualifying in the top 20 at IIT Bombay Boeing Aeromodelling Competition 2023.' },
+
       { year: '2024', title: 'Sky Maneuver – IIT Roorkee (AIR 2)', description: 'Secured All India Rank 2 in Sky Maneuver event at IIT Roorkee 2024, demonstrating exceptional precision flight and advanced maneuvering capabilities.' },
       { year: '2024', title: 'IIT Kanpur Techkriti – Autodesk Design Challenge (Winner)', description: 'Won the Autodesk Design Challenge at IIT Kanpur Techkriti, demonstrating superior design and engineering capabilities with innovative solutions.' },
       { year: '2024', title: 'Aerothon 2024 – Best Autonomous Drone (Winner)', description: 'Won the Best Autonomous Drone award at Aerothon 2024 for robust perception, planning, and mission execution with cutting-edge autonomous systems.' },
       { year: '2024', title: 'SIH 2024 – Hardware Edition (Winners)', description: 'Winners at Smart India Hackathon 2024 (Hardware Edition), delivering a practical, high-impact solution under tight constraints and time pressure.' },
       { year: '2025', title: 'Sky Maneuver – IIT Roorkee (2nd Prize)', description: 'Secured 2nd prize in Sky Maneuver at IIT Roorkee with consistent performance across precision flight and advanced maneuver rounds.' },
+
     ],
   },
   team: {
@@ -347,6 +357,9 @@ export const DEFAULT_SITE_CONTENT: SiteContent = {
           { name: 'Aakash Dhyani', role: 'Events Team', image: '/images/team/Aakash.jpg' },
           { name: 'Ansh Yelore', role: 'Events Team', image: '/images/team/Ansh.jpg' },
           { name: 'Dyumna Negi', role: 'Events Team', image: '/images/team/Dyumna.jpg' },
+          { name: 'Ansh Jha', role: 'Events Team', image: '/images/team/Ansh_Jha.jpg' },
+          { name: 'Rahul Shah', role: 'Events Team', image: '/images/team/Rahul_Shah.jpg' },
+          { name: 'Ruthik Roy', role: 'Events Team', image: '/images/team/Ruthik.jpg' },
         ],
       },
       {
@@ -359,6 +372,8 @@ export const DEFAULT_SITE_CONTENT: SiteContent = {
           { name: 'Apurva Verma', role: 'Finance Member', image: '/images/team/Apurva.jpg' },
           { name: 'Shrreyansh Anil Singh', role: 'Finance Member', image: '/images/team/Shrreyansh.jpg' },
           { name: 'Rudra Chaudhary', role: 'Finance Member', image: '/images/team/Rudra.jpg' },
+          { name: 'Hemant Lodhi', role: 'Finance Member', image: '/images/team/Hemant.jpeg' },
+          { name: 'Lakshay N.', role: 'Finance Member', image: '/images/team/Lakshay.jpg' },
         ],
       },
       {
@@ -371,6 +386,11 @@ export const DEFAULT_SITE_CONTENT: SiteContent = {
           { name: 'Vivek Malav', role: 'Social Media Team', image: '/images/team/Vivek.jpg' },
           { name: 'Bhawani', role: 'Social Media Team', image: '/images/team/Bhawani.jpg' },
           { name: 'Yash Dubey', role: 'Social Media Team', image: '/images/team/Yash.jpg' },
+          { name: 'Om Badgaiyan', role: 'Social Media Team', image: '/images/team/Om.jpeg' },
+          { name: 'Rahul Sheelam', role: 'Social Media Team', image: '/images/team/Rahul_Sheelam.jpeg' },
+          { name: 'Vinay Jangid', role: 'Social Media Team', image: '/images/team/Vinay.jpeg' },
+          { name: 'Muskan Sharma', role: 'Social Media Team', image: '/images/team/Muskan.jpeg' },
+          { name: 'Karthik', role: 'Social Media Team', image: '/images/team/Karthik.jpg' },
         ],
       },
       {
@@ -384,6 +404,10 @@ export const DEFAULT_SITE_CONTENT: SiteContent = {
           { name: 'Shrreyansh Anil Singh', role: 'Resource Team', image: '/images/team/Shrreyansh.jpg' },
           { name: 'Harsh Giri', role: 'Resource Team', image: '/images/team/Harsh.jpg' },
           { name: 'Abhay', role: 'Resource Team', image: '/images/team/Abhay.jpg' },
+          { name: 'Ranveer Arya', role: 'Resource Team', image: '/images/team/Ranveer.jpeg' },
+          { name: 'Devansh Gupta', role: 'Resource Team', image: '/images/team/Devansh.jpg' },
+          { name: 'Bhumi Mittal', role: 'Resource Team', image: '/images/team/Bhumi.jpeg' },
+          { name: 'Askini Joshi', role: 'Resource Team', image: '/images/team/Askini.jpeg' },
         ],
       },
     ],

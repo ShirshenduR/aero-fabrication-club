@@ -203,6 +203,11 @@ export default function TeamSection({
                               border="2px solid"
                               borderColor={`${division.color}.500`}
                               flexShrink={0}
+                              sx={{
+                                'img': {
+                                  objectPosition: ['Ruthik Roy', 'Ranveer Arya'].includes(member.name) ? 'top' : 'center'
+                                }
+                              }}
                             />
                             <VStack spacing={1} align="start" flex={1} minW={0}>
                               <Text
@@ -454,6 +459,11 @@ export default function TeamSection({
                                 name={member.name}
                                 border="3px solid"
                                 borderColor={`${divisions[selectedDivision].color}.500`}
+                                sx={{
+                                  'img': {
+                                    objectPosition: ['Ruthik Roy', 'Ranveer Arya'].includes(member.name) ? 'top' : 'center'
+                                  }
+                                }}
                               />
                               <VStack spacing={1} w="100%">
                                 <Text
