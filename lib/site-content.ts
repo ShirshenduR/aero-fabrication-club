@@ -314,7 +314,7 @@ export const DEFAULT_SITE_CONTENT: SiteContent = {
     subheading: 'Our victories and recognition in national and international drone competitions',
     journeyHeading: 'Our Journey',
     items: [
-
+      { id: 9, title: 'NIDAR 2025', year: '2025', award: 'Gold - Outstanding Design for Precision Agriculture', image: '/images/achievements/NIDAR2025.jpeg', description: 'Won Gold for Outstanding Design for Precision Agriculture at NIDAR 2025, demonstrating innovative approaches and excellence in agricultural drone technology.', icon: 'trophy', color: 'yellow' },
       { id: 1, title: 'Sky Maneuver - IIT Roorkee', year: '2025', award: '2nd Prize', image: '/images/achievements/SkyManeuver25.jpg', description: 'Secured 2nd prize in Sky Maneuver at IIT Roorkee with consistent performance across precision flight and maneuvering rounds.', icon: 'medal', color: 'blue' },
       { id: 2, title: 'Smart India Hackathon 2024', year: '2024', award: 'Winners - Hardware Edition', image: '/images/achievements/SIH24.jpg', description: 'We emerged as winners in the Hardware Edition of Smart India Hackathon 2024, delivering a practical, high-impact solution under tight constraints.', icon: 'award', color: 'yellow' },
       { id: 3, title: 'Aerothon 2024', year: '2024', award: 'Winner - Best Autonomous Drone', image: '/images/achievements/Aerothon24.jpg', description: 'At Aerothon 2024, our autonomous platform won the Best Autonomous Drone award for robust perception, planning, and mission execution.', icon: 'trophy', color: 'yellow' },
@@ -334,6 +334,7 @@ export const DEFAULT_SITE_CONTENT: SiteContent = {
       { year: '2024', title: 'SIH 2024 – Hardware Edition (Winners)', description: 'Winners at Smart India Hackathon 2024 (Hardware Edition), delivering a practical, high-impact solution under tight constraints and time pressure.' },
       { year: '2025', title: 'Sky Maneuver – IIT Roorkee (2nd Prize)', description: 'Secured 2nd prize in Sky Maneuver at IIT Roorkee with consistent performance across precision flight and advanced maneuver rounds.' },
 
+      { year: '2025', title: 'NIDAR 2025 (Gold - Outstanding Design for Precision Agriculture)', description: 'Secured Gold for Outstanding Design for Precision Agriculture at NIDAR 2025, demonstrating innovative approaches and excellence in agricultural drone technology.' },
     ],
   },
   team: {
@@ -360,6 +361,8 @@ export const DEFAULT_SITE_CONTENT: SiteContent = {
           { name: 'Ansh Jha', role: 'Events Team', image: '/images/team/Ansh_Jha.jpg' },
           { name: 'Rahul Shah', role: 'Events Team', image: '/images/team/Rahul_Shah.jpg' },
           { name: 'Ruthik Roy', role: 'Events Team', image: '/images/team/Ruthik.jpg' },
+          { name: 'Partha Pratim Karjee', role: 'Events Team', image: '/images/team/events_member_1.jpeg' },
+          { name: 'Tejas Pandey', role: 'Events Team', image: '/images/team/events_member_2.jpeg' },
         ],
       },
       {
@@ -374,6 +377,7 @@ export const DEFAULT_SITE_CONTENT: SiteContent = {
           { name: 'Rudra Chaudhary', role: 'Finance Member', image: '/images/team/Rudra.jpg' },
           { name: 'Hemant Lodhi', role: 'Finance Member', image: '/images/team/Hemant.jpeg' },
           { name: 'Lakshay N.', role: 'Finance Member', image: '/images/team/Lakshay.jpg' },
+          { name: 'Tejas Pandey', role: 'Finance Team', image: '/images/team/events_member_2.jpeg' },
         ],
       },
       {
@@ -408,6 +412,7 @@ export const DEFAULT_SITE_CONTENT: SiteContent = {
           { name: 'Devansh Gupta', role: 'Resource Team', image: '/images/team/Devansh.jpg' },
           { name: 'Bhumi Mittal', role: 'Resource Team', image: '/images/team/Bhumi.jpeg' },
           { name: 'Askini Joshi', role: 'Resource Team', image: '/images/team/Askini.jpeg' },
+          { name: 'Partha Pratim Karjee', role: 'Resource Team', image: '/images/team/events_member_1.jpeg' },
         ],
       },
     ],
