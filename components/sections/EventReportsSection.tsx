@@ -31,7 +31,7 @@ export default function EventReportsSection({
 }) {
   return (
     <Box id="events" py={{ base: 12, md: 16, lg: 20 }} bg="transparent" w="100%" maxW="100%" overflow="hidden">
-      <Container maxW="7xl" px={{ base: 4, md: 6 }}>
+      <Container maxW="1600px" px={{ base: 4, md: 6, lg: 10 }}>
         <MotionBox
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -55,7 +55,7 @@ export default function EventReportsSection({
           </Text>
         </MotionBox>
 
-        <SimpleGrid columns={{ base: 1, md: 2 }} spacing={8}>
+        <SimpleGrid columns={{ base: 1, md: 2, lg: 3 }} spacing={8}>
           {content.items.map((event, index) => (
             <MotionBox
               key={index}
@@ -77,12 +77,16 @@ export default function EventReportsSection({
               }}
             >
               <Box position="relative" h="250px" overflow="hidden">
-                <Image
-                  src={event.image}
-                  alt={event.title}
-                  fill
-                  style={{ objectFit: 'cover' }}
-                />
+                {event.image ? (
+                  <Image
+                    src={event.image}
+                    alt={event.title}
+                    fill
+                    style={{ objectFit: 'cover' }}
+                  />
+                ) : (
+                  <Box position="absolute" inset="0" bgGradient="linear(to-tr, rgba(10,14,39,0.9), rgba(0,212,255,0.2))" />
+                )}
                 <Box
                   position="absolute"
                   top={0}

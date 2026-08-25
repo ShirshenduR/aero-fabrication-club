@@ -108,13 +108,17 @@ export default function AchievementsSection({
                   boxShadow: '0 0 20px rgba(0,212,255,0.5)',
                 }}
               >
-                <Box position="relative" h="200px">
-                  <Image
-                    src={achievement.image}
-                    alt={achievement.title}
-                    fill
-                    style={{ objectFit: 'cover' }}
-                  />
+                <Box position="relative" h="200px" bg={achievement.image ? 'transparent' : 'rgba(0,212,255,0.1)'}>
+                  {achievement.image ? (
+                    <Image
+                      src={achievement.image}
+                      alt={achievement.title}
+                      fill
+                      style={{ objectFit: 'cover' }}
+                    />
+                  ) : (
+                    <Box position="absolute" inset="0" bgGradient="linear(to-tr, rgba(10,14,39,0.9), rgba(0,212,255,0.2))" />
+                  )}
                   <Box
                     position="absolute"
                     top={4}

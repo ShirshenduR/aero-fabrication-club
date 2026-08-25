@@ -78,7 +78,6 @@ export default function Navigation() {
     { label: 'Team', href: '#team' },
     { label: 'Alumni', href: '#alumni' },
     { label: 'Contact', href: '#contact' },
-    { label: 'Admin', href: '/admin/login' },
   ];
 
   return (
